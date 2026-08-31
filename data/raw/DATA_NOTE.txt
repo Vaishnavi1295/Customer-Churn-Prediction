@@ -1,0 +1,7 @@
+The included demo_telco_churn.csv is synthetic and is included for offline,
+self-contained execution of the portfolio project.
+
+The column structure follows the IBM Telco Customer Churn sample.
+
+Official IBM reference:
+https://github.com/IBM/telco-customer-churn-on-icp4d

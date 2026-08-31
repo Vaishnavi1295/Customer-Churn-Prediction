@@ -1,0 +1,54 @@
+CUSTOMER CHURN PREDICTION — START HERE
+======================================
+
+FASTEST WAY (VS CODE)
+---------------------
+1. Extract this ZIP.
+2. Open the folder in VS Code.
+3. Open Terminal -> New Terminal.
+4. Run:
+
+   pip install -r requirements.txt
+
+5. Run:
+
+   python src/predict.py
+
+6. Enter the customer details when asked.
+7. The program prints the churn probability, risk level and recommendation.
+
+WINDOWS SHORTCUT
+-----------------
+You can double-click:
+
+   run_predictor.bat
+
+JUPYTER NOTEBOOK
+----------------
+Open:
+
+   notebooks/Customer_Churn_Prediction.ipynb
+
+Run the cells from top to bottom.
+
+At the final "Interactive Prediction" section, edit the values inside
+customer_input and run that cell.
+
+WEB APP
+-------
+After installing requirements, run:
+
+   streamlit run app.py
+
+Or double-click:
+
+   run_app.bat
+
+GITHUB
+------
+Upload the complete Customer_Churn_Prediction folder to your GitHub repository.
+Do not remove the models/ folder because it contains the ready-to-use trained model.
+
+The bundled CSV is a synthetic offline demo dataset following the IBM Telco
+Customer Churn schema. If you want to reproduce the project with IBM's
+original dataset, replace the CSV as described in README.md.
