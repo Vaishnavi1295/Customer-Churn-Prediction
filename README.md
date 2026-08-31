@@ -1,5 +1,9 @@
 # Customer Churn Prediction
 
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-red?style=for-the-badge)](https://customer-churn-prediction-9gzwaxdvvvzqvnamzwtegs.streamlit.app/)
+
 An end-to-end **Customer Churn Prediction** project built with **Python, Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, and Jupyter Notebook**.
 
 The project predicts whether a telecom customer is likely to churn and converts the probability into a simple **Low / Medium / High Risk** retention signal.
